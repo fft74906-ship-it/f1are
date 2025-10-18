@@ -1,0 +1,5 @@
+{ "name":"공수취향표", "version":"1.0.0", "private":true,
+  "scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},
+  "dependencies":{"react":"^18.2.0","react-dom":"^18.2.0","html2canvas":"^1.4.1","firebase":"^9.23.0"},
+  "devDependencies":{"vite":"^4.4.9","tailwindcss":"^3.3.4","postcss":"^8.4.30","autoprefixer":"^10.4.14","@vitejs/plugin-react":"^4.0.0"}
+}
